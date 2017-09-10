@@ -1,13 +1,12 @@
 **Navigatie**
 * [[Home]]
-* [[Installatie]]
+* [[Installation]]
 * [[Website]]
   - Start
 * [[API]]
   - Tokens
-* [[Sources]]
 
 ---
 
-**Bronnen**
+**Sources**
 * [link](https://example.com)
