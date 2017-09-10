@@ -13,5 +13,4 @@
 
 ---
 
-**Sources**
 * [[Technical description]]
