@@ -9,4 +9,4 @@
 ---
 
 **Sources**
-* [link](https://example.com)
+* [[Technical-Description]]
