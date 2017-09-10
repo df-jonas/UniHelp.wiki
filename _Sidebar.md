@@ -5,3 +5,18 @@
 * API HS 3
 
 [Website](https://github.com/df-jonas/BP2017-2018/wiki/API)  
+
+
+**Navigatie**
+* [[Home]]
+* [[Installatie]]
+* [[Website]]
+- 
+* [[API]]
+- Tokens
+* [[Sources]]
+
+---
+
+**Bronnen**
+* [link](https://example.com)
