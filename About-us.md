@@ -4,8 +4,8 @@
 We'd love to hear from you!
 
 Personal websites:
-- Jonas De Frère 
+- Jonas De Frère   
 <https://www.defrere.be> (dutch)
 
-- Arno Stalpaert 
+- Arno Stalpaert   
 <https://arnostalpaert.be>
