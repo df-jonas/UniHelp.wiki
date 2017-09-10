@@ -1,4 +1,4 @@
-**Navigatie**
+**Navigation**
 * [[Home]]
 * [[Installation]]
 * [[Website]]
