@@ -2,9 +2,14 @@
 * [[Home]]
 * [[Installation]]
 * [[Website]]
-  - Start
+  - [[Authentication]]
+  - [[Tutorship]]
+  - [[Groups]]
+  - [[Public sharing]]
+  - ...
 * [[API]]
-  - Tokens
+  - [[Tokens]]
+  - [[Users]]
 
 ---
 
