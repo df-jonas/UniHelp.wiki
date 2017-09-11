@@ -3,8 +3,8 @@
 1. Download and install Composer, the dependency manager for PHP.  
 https://getcomposer.org/download/
 
-2. Download and unzip the latest release of `title`.  
-https://github.com/df-jonas/BP2017-2018/releases
+2. Download and unzip the latest release of [UniHelp](https://github.com/df-jonas/UniHelp/releases).  
+https://github.com/df-jonas/UniHelp/releases
 
 3. Navigate to the directory and rename `.env.example` to `.env`.
 
