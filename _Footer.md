@@ -1,1 +1,1 @@
-Copyright (c) 2018 Jonas De Frère / Arno Stalpaert
+Copyright (c) 2017 Jonas De Frère - Arno Stalpaert
