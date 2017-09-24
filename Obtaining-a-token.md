@@ -27,7 +27,7 @@ You should note that:
   - ``@param email (correct format)``
   - ``@param password``
 
-## Response
+### Response
 In both cases, the response should be the following:
 ```
 {
