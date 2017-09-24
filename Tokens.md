@@ -1,6 +1,6 @@
 ## Navigation
-1. [Using a token](https://github.com/df-jonas/UniHelp/wiki/Tokens#using-a-token)
-2. [Obtaining a token](https://github.com/df-jonas/UniHelp/wiki/Tokens#obtaining-a-token)
+1. [Obtaining a token](https://github.com/df-jonas/UniHelp/wiki/Tokens#obtaining-a-token)
+2. [Using a token](https://github.com/df-jonas/UniHelp/wiki/Tokens#using-a-token)
 
 # Obtaining a token
 
