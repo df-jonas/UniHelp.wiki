@@ -53,8 +53,6 @@ To use the API, every call should have following headers present:
 - `Content-Type: application/json`
 - `Authorisation: Bearer APITOKEN`
 
-You can check how to get a token in the wiki "[[Obtaining a token]]".
-
 ## Get current user
 ```
 GET api.unihelp.be/user
