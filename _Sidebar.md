@@ -9,6 +9,7 @@
   - ...
 * [[API]]
   - [[Obtaining a token]]
+  - [[Using a token]]
   - [[Users]]
   - ...
 
