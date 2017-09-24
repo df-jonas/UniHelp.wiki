@@ -8,7 +8,7 @@
   - [[Public sharing]]
   - ...
 * [[API]]
-  - [[Tokens]]
+  - [[Obtaining a token]]
   - [[Users]]
   - ...
 
