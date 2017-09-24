@@ -1,4 +1,3 @@
-## Obtaining a token 
 All API calls are authenticated through an API-token. To obtain a token, you should do one of the following:
 
 ### Register a new account
