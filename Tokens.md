@@ -6,7 +6,7 @@
 
 All API calls are authenticated through an API-token. To obtain a token, you should do one of the following:
 
-### Register a new account
+## Register a new account
 ```
 POST api.unihelp.be/register
 ```
@@ -22,7 +22,7 @@ You should note that:
   - ``@param password_confirmation``
 
 
-### Login
+## Login
 ```
 POST api.unihelp.be/login
 ```
@@ -33,7 +33,7 @@ You should note that:
   - ``@param email (correct format)``
   - ``@param password``
 
-### Response
+## Response
 In both cases, the response should be the following:
 ```
 {
