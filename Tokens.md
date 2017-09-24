@@ -1,3 +1,7 @@
+## Navigation
+1. [Using a token](https://github.com/df-jonas/UniHelp/wiki/Tokens#using-a-token)
+2. [Obtaining a token](https://github.com/df-jonas/UniHelp/wiki/Tokens#obtaining-a-token)
+
 # Obtaining a token
 
 All API calls are authenticated through an API-token. To obtain a token, you should do one of the following:
